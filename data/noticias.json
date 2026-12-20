@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T05:07:38+00:00",
+ "generado": "2026-12-20T12:24:32+00:00",
  "generales": [
   {
    "titulo": "¿Qué tan llenas están las presas del Cutzamala? Alcanzan más del 90% y registran su mejor nivel en ocho años",
@@ -12,6 +12,12 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmaVBmb2JTcTV6TWsyeUZoemhlLUV0cnJOemRkYUZ3eVYwM01mTkNGVlZPemhLRDJLN1BSR1RRSHVueTJaUE1sZXEzbHlmN3pwV1NtUnB0SXM1NEk0SlQ4U3d4aTNkcWc2cVRPUldMa3FKckdORkQw?oc=5",
    "fuente": "Maya Comunicación",
    "fecha": "2026-12-16T01:45:37+00:00"
+  },
+  {
+   "titulo": "SIAPA reduce tandeos de agua en Guadalajara; actualizan calendario",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVk1V0ZYbHlJME1PRlpQZF95dzZrWkI1dW9mdlcxUndwQWZ4U1kwSF9DLTh6Z2pNbU9iWHl0YmlWdFJYZzU1VkNGVVpJNEdUZE1Yb0VwYmNFOUg2cUtyZzhibk4wN0tlbU9ab1pfeHV3ZkNtcC0wb3l1ZUdXbGstN1U2SWRsLUtzSng5cnE0STdUWmlrMmhrZkVpUmhaeUFTZTktRG91QmRxaDBhOHBkMTJtOFFXNTVDM3NERUpJcw?oc=5",
+   "fuente": "Debate",
+   "fecha": "2026-12-15T17:01:36+00:00"
   },
   {
    "titulo": "Lista de colonias con cortes de agua este sábado 12 y domingo 13 de diciembre en el AMG por los tandeos",
@@ -77,12 +83,6 @@
    "titulo": "¿Vives en estas colonias? Calendario de rotación de agua del 30 de noviembre al 3 de diciembre en Guadalajara",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakwtT0hCS2dBS194NVZzREZ2SDR2RS0zRjA2eGhscUJqbVlwOUpVXzRaRGstclp1LTJ3VlBvZFBLOHYtTlhaQlNsMFUtSTVmSGctT0RZS0dDaDB1UWhiVjFKX1BwdE9qb29pZHByOVM2ZGpfek1NOTBIdkUtLXhNTFVmWnRuZzhFdHZMUDN3czhlMm04SzZ3UVpRdHowdi12MzktNnI5eFNFMnlIQzJvd0tmT2RGZTBfbVRwLUpOZ0lJVUt1MmNxR3RaQUtKbmpzLUxCc2lUZEdENWViZlBR?oc=5",
    "fuente": "UnoTV",
-   "fecha": "2026-11-30T08:00:00+00:00"
-  },
-  {
-   "titulo": "Conoce la lista completa de las 627 colonias de la ZMG con condonación de pago del SIAPA",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmJKN1dyZFNrbFkzQ2FMMHo5WURCVnNUT2prMEVrdGVDaV80anJjbmE3ei1DNnR3TndFQkFyc2daQklKcG5adnBKQlNsczFtSjBfandKdTgtMi1aaGtmMW1FSmpqdkJTaURHcElweU1rWHZGcTV1czlVdGJnYWgzRTRMNml0TkVoUHkzSTBsbVdOdzV4ZGQ2eFVCNUtGZzNaZnZCbFVhekdGOHhiME93ZXU3d0l3RHdTOFRYS2lnVnlLOXdpRUHSAcsBQVVfeXFMTzBJQnJGSEVmU0dZbkJlQmtPOHB6cHdWang5M3RKZks4WWxWZWlmaURWcG5aUEFBRjBYclNoNXJkYlk2RWk5cmVnMFNIa0k5bnFKekxBd3dvWVcxcXFIWVhlNnRYSUt3YkpfMWpVMjlVZnZJY1ZYVVRwZ2xYMURWYXl1M2wzelg3VW5lbFRGWUxSU0lDd2RJRVFrLU9oUXZMQlhQYkZ1UVR2VDhraW1FQzVjT2NWN1g2OUF2RUExUGRPeVVET01XVTRITjA?oc=5",
-   "fuente": "El Informador",
    "fecha": "2026-11-30T08:00:00+00:00"
   },
   {
@@ -152,16 +152,10 @@
    "fecha": "2026-11-22T08:00:00+00:00"
   },
   {
-   "titulo": "Tandeos del SIAPA: Zonas afectadas este lunes 23 de noviembre",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2hZMmZ1Szd2ZFB0Z1Rjb3hWV1hKRElvcUpEeWRrQjd4NWQ5bnBTQ2xrRm5pMmtvcDk1S0p0Wk1ud1lEOXRwWnlaSEJvd01fVU05cm00d1doRUpWTFhXdG1hYWN5YlUyb0JaNXhaNFlkUG9Xbi1KajZtT1ZlQWNKY0xkZlBkSmJVQk9VZThwUEd6WXRneHE3b3Q4RTBsNnJiVXVWQTU0Q3hvWHF6WXpvcGZfb9IBuAFBVV95cUxQdnNWLXdPOWp4azhVUTd2dGJnbG42UUhYQUtWdnF4eC1kVTR3bHpteldoaUVOVXN5Y1NIbVpCYnI0RnN0VFdXMURQV3NQcjJhWDZ5TFNEcmtYS25OLV93RHhEYmVDMl81Q2RWaC1zYlpDeFhVWUF4VlRCX0xUQXdhNXVnVU9IQ0lYVlhBb1dmaklUdGdJeG42TmNkWE5Rc3g3dlRDT0c1QVZQaUtBWmhTTXNGTHRxbzJV?oc=5",
+   "titulo": "Zonas sin servicio o baja presión de agua HOY domingo 22 de noviembre",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGpsb3J5SHNTc1NER0xBaFhZWGMtM2cyR1RzYVlEck14MWF3SEVnT3JpNDJTX0xDR243ejlsN2ViNi0ycUtFMWRMRlNYQm41cGxxRFJCa2hDVXA4cDhQS1AwNThQVTc4Q0w0QXh5czNnM05iYkxHd0FNQUlWUGpYMzhKMDIzVE51NDhaUjduNGdtUU1GMUR6cUJhZzVpQWtvTzBZSGo0QkJ6ZEJUalJyQUQ4WHo5ZVdPQ2I3aVE3TVZ5T1lYZDFFY0hyb3loRk5t0gHWAUFVX3lxTFAtSlVpRzMwcjM4X3dYd2QwRUN3NENEZGNYNFd5WkdUZE10X2ZXWUtuTGtFd0k0LTlOQW1NTWFEZkNKSmM5cS1SXzNndXJDa2ZINS1EWUY1NTJ6T3RacDBpdnk2V3ktdkppVElxU1ZQZUJNWmtZSk5MdFFQd3N5YTZGMmNxRFNxTHhveGlkekl2N1dIVUpnU1VFS0F6alpEcmt6bV9lZk9XTDduWm9mOE01R2YzbndMZzFyUXhvYVNiOVEtR0ZnVnppNjJmR3BZbVFKZjNhUVE?oc=5",
    "fuente": "El Informador",
    "fecha": "2026-11-22T08:00:00+00:00"
-  },
-  {
-   "titulo": "Presa de Valle de Bravo alcanza 99.3% de llenado, revierte sequía histórica y reactiva el turismo",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdFhMNzkzRzhvTFlyY0pTU0poN0xvSFhJYzJJcDhiaFppNVdqdW1mbjNtcFU4NlNMMFNMVnNUWFhWaFlRMjZ6c3A4NFFwRWIzc3gtREdJWjMxRzdOV3c4V2gwVm1PRzJSN0hvc0ZoZjB1cWlHNGNIRDRNSFdNc3dhd2xWS1I4eEJZN01ISVhqcU9nbzBpYXMzME9ncEwzWWZnd2MzUmZoWWRfWE5rc2VrRTB0OG5MMV9YcV9hMkUzX1FIU3ljSlVYa21VTUxPSlVzb0JFakg0RFFfa1E?oc=5",
-   "fuente": "UnoTV",
-   "fecha": "2026-11-20T08:00:00+00:00"
   }
  ],
  "por_problema": {
@@ -215,7 +209,7 @@
    {
     "titulo": "SIAPA amplía a 678 las colonias del AMG beneficiadas con descuentos por mala calidad del agua",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWFlnZ2N1bTJCVFpMNnB4dWdyczVkeEEwTW1rbGhtOWVhNFRiWl90QkNxb0ZqOG9GaTBYX0FfbWpHelBJR0JrSjNQcUFlUXg2M29GdEoyV0xCUXp2X1RLaW5mRzVJMUJMUDNXVHhVMlB3SHdvQjh2cDA3TE9JQXdDMmotdGRHTF9oN1ZFcNIBjAFBVV95cUxObF9Bd1gwazZxLTFuSWhzalFIZjhQdF9yMTJzY2VFWERlSmFwM1BtcWJfNl8xRmNCYmdiVFBWSUt3bE1tZGVlbmhwMkFTMFZ2Y0tTdzRtd1NidjBuMVAzZGxueGZ4THVUS1R1MGVFaWEyX0pheFV5UV9NTlE3Qk4wREtIUHNhbXlLdkMwTQ?oc=5",
-    "fuente": "Milenio",
+    "fuente": "MILENIO",
     "fecha": "2026-11-25T08:00:00+00:00"
    },
    {
@@ -255,10 +249,10 @@
   ],
   "tandeos-zmg": [
    {
-    "titulo": "Lista de colonias con cortes de agua HOY viernes 20 de noviembre en el AMG por los tandeos",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSllUY3ZuZ3FCeE85WVM4OExEUXV0eThMSmpEOUJ4ZWxCeHg1ZzFsWDJrM29NdHBqTWg2Mjh4OUQ5T21Hb0hCUDlrMlBOcHVtRWtzV3FmdjRjbFloVC1LYnZlRkV4c0ZwV18zVmtMc3hQcnFrdEFacEQ0NWd6LUV4TTJhTy1fTVZxS2R5YXF0WHplWnNieGd0cC00dmQ3cmQtX0J1ak9UNzB5QjV2MTlidGZLXy1Cb3JsTVdLbzljU0N3MDM5anZBcWV5eDVMbmdEeFdJS1VDT0J5dmx5Ymk1aXRRTdIB6AFBVV95cUxPZUN0Q3hBc05iVV9BWVJMRVBYYkJoUUJFNS1GTFh3cWVRb0xXY3JTMVlfOVJ6b29hOFU5dGlFZks4Z0JoMm5yTjROWDJHU0d2YjdTbU5iLTZHT2hXaVlvc0FQWmd6ZGE5MGhwaFFZNlhoOGwzeWIzMlR2emFsWVZ2NWlEdnNvc3RZLWhyTTY2a2FQOGQyWU9mTV9HR2o2WUY1eTAxYlFwY3o2NnI0ekF3bkpCdEhVaXpMcDFMRHhRZzJlM2VVcjI2dTRyZjVGRkdGc0NXTks4a2hWMEZKODRvNkhIZy1ZRDV5?oc=5",
+    "titulo": "Lista de colonias con cortes de agua hoy lunes 30 de noviembre por tandeos en el AMG",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQzk0ZkV3NFVtamtBc3dfMkttZFFVRmxPR1lrWFJLeGNrb3VsN2xIamdMSjJoSjJIeExxYWplUnJmSHdMRUNBck5WaWZHYWZMYXNuUjhqWm9WaTBSc1Ztd3dEMkV5OUpNdFRQaDR4QXlXc3IwRVBkWXlydkJUR3gxcEpwSTVqbVhLTGYzVWg1cDhzNk9LaTJsMXZocEJ2QThuRGhod1ZFMVNRWm1ObVdKMTFFTEZDeG1ha3k1YWRnUDRpQ2Z5Z3Z6U3B1T1FFT1R1SlRaek5yWFA4X1nSAeABQVVfeXFMTkdkMEE2UTJmU1pMMnJLblhDR2k4UDZlX3EtQWlnN3Z4aVVINTlwd2pTMWRBUjRpeHhsSFk3VjRvSkVGb2NybHdfRkNhLVpYaTRSY2xBclpaaDh2bDF2REJIRXhkaXk1WGp0YWdhQmh0X2J2MlhmNHk4eEMwbV9oYVZhQzdELXVsOExJUHlrc1Z3RnY3RmYwMXA5OFlrSURRdHpGM0hMb2RyOGN1emJaM0YxR2gxTjFHOTlHdGJjRmlKZHFvcnJwTHFBWUs5bUNHeUMwMjZwVENZNWt5d0tFdE0?oc=5",
     "fuente": "El Informador",
-    "fecha": "2026-11-20T08:00:00+00:00"
+    "fecha": "2026-11-30T08:00:00+00:00"
    },
    {
     "titulo": "¿Qué colonias tienen descuento por mala calidad del agua en Guadalajara? SIAPA amplía zonas",
@@ -267,42 +261,30 @@
     "fecha": "2026-11-26T08:00:00+00:00"
    },
    {
-    "titulo": "En qué colonias aplican los nuevos tandeos del Siapa en Guadalajara los DOMINGOS | Lista",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVNFNE5GdlVfZUVVOFRiUFlET0tjLW1Gd05nQWZaM2R0Q0RlUVNCWFh6Yk8tQjhEZEZHUE5kVXRmUkpOdDN3QUdLb053LUIzNDdfV2pTUXA4ZlZTM2c0VjZFYkoxdV92ZmVnbHh2R2Z6WF9jUE5aSDRMN3dCc2hqdkJNdEVsVHhmZzRMLUlqRnFUZ24y0gGUAUFVX3lxTE9VY3FpMWI3OHljcExGZXpLLU1FTXExbXoyNlF3QzNKN2tVbHdLeVc2V1V1X1dqMWViR2xDcDdIVVVSWnlmSkNoVHMyY2w1NTJScHFmZWpWOE9BVlo4bVozdXR5bzNwVzZSeF9pb054ZWZ5dG1GaEE2b3RHVGhra2dNNnNwdUpfSFljdTQ1OFFjU2htZjY?oc=5",
-    "fuente": "Telediario",
-    "fecha": "2026-12-20T00:46:00+00:00"
-   },
-   {
     "titulo": "Anuncian horarios de tandeo de agua para este fin de semana en el Área Metropolitana de Guadalajara",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRjR3LTU0d2VCa3R5RVVLVWJTRWZzYVV5V1dPRm9sODl0STZVVzZDa190V0VKYml4ZzdyRUdPYVdOZ1pFbjdjcTRBMy0wMlYzME9OZllndU55R091anBuTk9PbzlNUG1fTXphVXR4SFRwbHZnaGV2MzdGQW5BYlBYRkkzc0FmQ1NiV1JnTm9uQnVCaEJYWEpoV3lSSzFZV29GUjZ0ZVVMVFJwWmdlQ3pQendmZXY3SXplYjRKWG5Fb195NjM2MXdiTjQ2LUlOeWQ0ZjBxYQ?oc=5",
     "fuente": "UnoTV",
     "fecha": "2026-12-11T08:00:00+00:00"
    },
    {
-    "titulo": "Lista de colonias con cortes de agua hoy lunes 30 de noviembre por tandeos en el AMG",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQzk0ZkV3NFVtamtBc3dfMkttZFFVRmxPR1lrWFJLeGNrb3VsN2xIamdMSjJoSjJIeExxYWplUnJmSHdMRUNBck5WaWZHYWZMYXNuUjhqWm9WaTBSc1Ztd3dEMkV5OUpNdFRQaDR4QXlXc3IwRVBkWXlydkJUR3gxcEpwSTVqbVhLTGYzVWg1cDhzNk9LaTJsMXZocEJ2QThuRGhod1ZFMVNRWm1ObVdKMTFFTEZDeG1ha3k1YWRnUDRpQ2Z5Z3Z6U3B1T1FFT1R1SlRaek5yWFA4X1nSAeABQVVfeXFMTkdkMEE2UTJmU1pMMnJLblhDR2k4UDZlX3EtQWlnN3Z4aVVINTlwd2pTMWRBUjRpeHhsSFk3VjRvSkVGb2NybHdfRkNhLVpYaTRSY2xBclpaaDh2bDF2REJIRXhkaXk1WGp0YWdhQmh0X2J2MlhmNHk4eEMwbV9oYVZhQzdELXVsOExJUHlrc1Z3RnY3RmYwMXA5OFlrSURRdHpGM0hMb2RyOGN1emJaM0YxR2gxTjFHOTlHdGJjRmlKZHFvcnJwTHFBWUs5bUNHeUMwMjZwVENZNWt5d0tFdE0?oc=5",
+    "titulo": "En qué colonias aplican los nuevos tandeos del Siapa en Guadalajara los DOMINGOS | Lista",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRVNFNE5GdlVfZUVVOFRiUFlET0tjLW1Gd05nQWZaM2R0Q0RlUVNCWFh6Yk8tQjhEZEZHUE5kVXRmUkpOdDN3QUdLb053LUIzNDdfV2pTUXA4ZlZTM2c0VjZFYkoxdV92ZmVnbHh2R2Z6WF9jUE5aSDRMN3dCc2hqdkJNdEVsVHhmZzRMLUlqRnFUZ24y0gGUAUFVX3lxTE9VY3FpMWI3OHljcExGZXpLLU1FTXExbXoyNlF3QzNKN2tVbHdLeVc2V1V1X1dqMWViR2xDcDdIVVVSWnlmSkNoVHMyY2w1NTJScHFmZWpWOE9BVlo4bVozdXR5bzNwVzZSeF9pb054ZWZ5dG1GaEE2b3RHVGhra2dNNnNwdUpfSFljdTQ1OFFjU2htZjY?oc=5",
+    "fuente": "Telediario",
+    "fecha": "2026-12-20T00:46:00+00:00"
+   },
+   {
+    "titulo": "Lista de colonias con cortes de agua hoy martes 24 de noviembre de 2026 en el AMG por los tandeos",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeHpzamdLbnl3REdhSmZHSzQ2cG80S0d6a1Y5RkhXUEFnWEl3QUUwOXpHMjd4UWRuV0ZTWnROQXM5dGRWQlZGV05vd19jM1BZV1ltUk1BUWREdzlSa2pHQmpwU0NmSlVTME5SSGllOXBtbVR5cTJIcTY0YUpfSnEtQmctRWplcDJHMnBmekhOYkZpN25Ca3lTQ3Q5RHJ5NDR1a3pxdzF0MEh2WEVDR28wOFp2NG5EUjloSExmemFCYk5QNXE0UVc3RUhEcXVSWFpQSXFrRGRVNXRUc2ljdXJwMlc4VzhZMi1qSEZZNNIB8gFBVV95cUxOT3pybF9mamVXN3FtWGpzT1R0TzdEZ0VqNkJOU1h2VG5WX0lIdHJhcE5VQ01BYXNpXzkzSThOaXpGTTFtX1VDekpUM0NWTTVOZVBqTzZfN3ZvMUg5VUpwbl9XZjVJQzFSM0l6SEZBQVdIcmdVbFZOLWdKMGJOd2w5ZnZ1SUF1c2hfcDltVlFhRlBEQmkxS21SZnBhRXlEMTNTMkJsN2oxbWlZVXZxN3k5cm12dlVqUHcwY1I4LVNpNkhlUkNrZUx2REF5dmlXT0NGdzZpZ0NRZl9qWVBBVmpXSE1UOWhFY2FwUVpKYTZvaXJUZw?oc=5",
     "fuente": "El Informador",
-    "fecha": "2026-11-30T08:00:00+00:00"
+    "fecha": "2026-11-24T08:00:00+00:00"
    }
   ],
   "el-salto-industrial": [
    {
-    "titulo": "Jalisco: intoxicación por gases en empresa de El Salto deja 35 trabajadores afectados",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcFRheU5ERk42Mmw3QmE5WVNyNmw5UGpFV0NPbUlvcDBjWHBuQXc0X0xJakV5WTBIU0hzUTdFSERpZ0M5VFpUS3ozUF9FNmJsa1ZhY0hjN0paVkFEWjRlTUxBUVRhaE9ZdGhJZmlVZXJnZTVRbU9yMmV0N2M3ZEVrUFQ4YWlfbXlJS1ItZE5jYm4yMC1NRmZqZzVwclJqUFptaGF3c3FVMDJWZmk4RUdaeTBnNVl6anY5Vmp5b2x2SGNoMzlOanhNLWlJa0k5RXEzT0pva1ZB?oc=5",
-    "fuente": "La Jornada",
-    "fecha": "2026-11-20T08:00:00+00:00"
-   },
-   {
-    "titulo": "Intoxicación masiva en parque industrial de El Salto deja al menos 35 trabajadores hospitalizados",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRGJnNDVlY1ZrMU9jNHpMUVo4R3pKX2NWUkh1d0tjTE1yQWhuNVZwVWZReTM5UEZ3Yk1JcE5rSnJ4UTY3eWpRX3A2OVhrTVlFMnJPMUU5cUtVRG5NM01GRVZfazd6emR6dmRwRUgwVjJEWmxyUkJBY1lBcFlPSi12OUtCcnNUWWpyZnN1WEZlcTVoSkhnYk80cGltX25YRmxpODF4V19nODNaS3RYUUVrWjkwVWJfME5lcVB4OEtjWkFDZjl0U3dnVzdBcjZIMlVW?oc=5",
-    "fuente": "Notisistema",
-    "fecha": "2026-11-20T08:00:00+00:00"
-   },
-   {
-    "titulo": "Jalisco acelera su expansión industrial",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXJJS1pTUlVkSzVYbUxIZ05UQkdWamk2ZmpMdlg4SG5qNncwTEF2U1FrOWp6ZkxnRkJpSUtRUjFxN1pLeFBzYUF0VGp1dlFFWnpWZlRYYXBRbWx5RjI3dkpmUGV0U0VZMFhodEFpSnpUVzdIRjYzMzRKVDdUSFhGVnlKczVCY1E?oc=5",
+    "titulo": "Honda acelera su producción en Jalisco",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZkg3bHBJNmFzamFkaUhLcGVlWVFpenZBeE9BdzZRbHFIaU1oa0NaR3BJUlY0SHBOa2dQRlF4NFg2NGpMek5SQXA0YlhJZV9KZGlPVWNHbS1qNGpFMHFMWlJDRTlDSmU1QWJKckJBTk1kUEFNbG43c1RNSGdETWJoYTZUNmRMdw?oc=5",
     "fuente": "Somos Industria",
-    "fecha": "2026-11-30T21:46:46+00:00"
+    "fecha": "2026-11-30T21:52:02+00:00"
    },
    {
     "titulo": "Barreras no arancelarias de EU afectan a industria de autopartes en Jalisco: Rubén Reséndiz",
@@ -315,6 +297,18 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkVGVm9HMm9POTl5eHF6bmFyaU5laHJHWGZzQV9QRTFxdXJZR2pKZG9pTXN1RVJCSnZQQ3hRdk5sQnBVdHFDWV9YYllQRENCNlBOVXpTOWlSeXNKV2lDNEw5UmRjZnQ5N25UTzlyQm1URjRBV0dKeVQyV0Vvc1gtSFQzOU1vYVlqM0ZGdHhfNi1jSFVFNWU1dmZ3dWpBSmNsV0dNR3AyNUttQdIBrwFBVV95cUxPTkdRSHB1blBWYjdNOTFmOUVfQ1FGWFI2UTRYdkJ6QW1NU01fb3ZBTFJKMC1YS0NtNmw2WUQ4Yi1rN1NvUUhCWHZOY2UxSTBTMHU5U0pnb2xpRW5rVFhpekZpbkJaekhSYmx2Z1FKdzdIamwyMkliZklNbXFXWFUza1ctdFdGXzBJWF95N2FjUXEyYXJYbHFoTWRlNzdsUWNGVEE3WWloQnd3d3dlbUVN?oc=5",
     "fuente": "Líder Empresarial",
     "fecha": "2026-11-26T20:15:59+00:00"
+   },
+   {
+    "titulo": "Siete empresas con pozos dieron parte de su agua durante tandeos: CCIJ",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXNGQkdtSVpuNkFMRDJUUTJ5UV9hekdEYkpMaDQycF9NeDd0VnFtV0tXS2xMUnF5OUo0dFdFVE4yWU52SEQxQzZKRGIyY0FJVmdCSFliQ19xUThnTHNNLWpFNDZCYlhvcTBnUWU2eEliak05dmU0a2VnaHVwODFmdE5n?oc=5",
+    "fuente": "UDG TV",
+    "fecha": "2026-12-15T02:00:00+00:00"
+   },
+   {
+    "titulo": "La estela tóxica del Río Santiago",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iSVlHVmJDSHl3ZnBNTm12SzRVWGdxYjhvOFVXOC1hRXMwNno1YjZjTUlXZ3Azbk05aEFjSTlsYzVWY2JVbFFQQzdTNjROVGlQVUplaDdsdW1nNmJ0Y3J0OUFSRFFLRHJBOFVEeTRpLWd6SnFrT2VHdQ?oc=5",
+    "fuente": "Gaceta UDG",
+    "fecha": "2026-12-11T08:00:00+00:00"
    }
   ],
   "picachos": [],
@@ -391,10 +385,10 @@
     "fecha": "2026-12-14T22:19:08+00:00"
    },
    {
-    "titulo": "Investiga Contraloría contaminación en la presa Las Pintas",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMFVHRGdTNktITmRZNG9pZFpYRk96blVCaTFSSG1SNi1wZ09reGN3clIxRm05OTFkeUd3My1IOGlNWENnWmcyMVhwcnlPb0dwUkJwZHJpSXBmb0h6WXB4RVktSnRKMWo5TE9aNFZNeVlSRVZhTDMyVnNPYmpCNW9KaTZFNVZfaGdNRlc2bFdHTUZ0Qkt4UjZaS2dYUVMwNDBjbUJFUEFXdGFwZTRISHhqa0ZEa3F5VXlHV2ZXeNIBwgFBVV95cUxPZUFsb1dRX2xtak10VmZfNDU2d05HS0ZxOVBXRTZMcnlaeWFfc1ZuYXlST0I2N1l3Z25BYnNFWUZtcl95Z2JUemtwcEVZN3BLbDNRRXEwVmFXNmp6aXNXbjVvODNwbDlfQ3BEeWxEb2tMaEkwYW91UjJNWW45blBlMV9aSWFqOFpRRXZCTE9FM080di1VcFk0ZlRyWWxsSEQxN3pDNzRtQUpOVjkySEE2dmFta1k5MXZFeWREbmM1UnN0Zw?oc=5",
-    "fuente": "El Informador",
-    "fecha": "2026-11-20T08:00:00+00:00"
+    "titulo": "Anuncia Lemus eliminación gradual de tandeos y normalización del agua en el AMG",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSUJMR2NTdUl3RnphOHN4cjBZSnpGY1dZMnNZMWVXYW50VkhSY3ZPNzVhTzloVjJFU2llU29veGJyRkZwdzJYZ3Q4Wm1qTmRxaktNUHB3ZUtxQ241SHJmT193T2VEczRLY3ZFeE5IbGhoUG82SnFLa0N0OExLTkJ3QWtqYjE3Tzl3S2dfOEszY2xZcVRGN3lNQ094eGJOMENCZVpCS1N5c1VSaG9QdlBTMXo0SmdXaHI4V2lHc0VqN0N6bTJnV3dvUkliZVJPMGtOanc?oc=5",
+    "fuente": "La Crónica de Hoy",
+    "fecha": "2026-12-14T20:19:04+00:00"
    }
   ],
   "lerma-la-barca": [
@@ -499,6 +493,12 @@
   "zapotillo": [],
   "zapotlan": [
    {
+    "titulo": "En sus 70 años, el Museo del Sur de Jalisco se reinventa y ofrece una lectura integral de la región",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOXBpcmFEMnpqYzFISlNhc3NnTm1mSjVJQUtrdUo0ZmlzR2xCUVdLOFNGUWJuY1drSC1LMnViaVoyMEh6eWhod0lOV2dsaHV2dEhwNFN0eWM4bUowOGU0azNNbXZDb3p5Q0ZuVkI0NW1uazlReVRPd19GbUt3MFh2WkN1NlVFVUFzcDZPTjBLN3BUSEYyZEVOSGRaSnFSbXI1azRFZ2dSMy1Wa1JHdi0temg3aXNucHpscUszMklWdW9MX3RlLVdibzJRb3o?oc=5",
+    "fuente": "INAH",
+    "fecha": "2026-11-24T08:00:00+00:00"
+   },
+   {
     "titulo": "Llega a Ciudad Guzmán Agave Fest del Sur",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRFRmWUl2X1ltRkhjaUVuVGxTblNhY0Vtd2Q1QVZtZTN6VE5Pbm5OT2xBemhrbzJuMzNQTUlhUkU5TDRfenFFQ3BaN1lBUGhsSWloUmVYYXJRUEtpM205MmlHcFI4Z3FaV0t0dmJVRFl0YmZ6dXRvRU1OOFZNY0hhckV0NDVvaGVEVXU5TDlpN0FRTjJ1RFE1ckJXa3lyR0RxUmVN0gGoAUFVX3lxTFBsXzBTcmNreUxhOVRKUjRFZ3Vhb3BVRU9iV2QwS2xmNDRhZ3VGU2xQU0VRa1VRejlhekZiUV9jRGdleDFEa3NZamtlam5DRldkaWVUWEROMHNQdUF5eWlfd0lWVnVJbEZfUDdsN1hPbWwtTURWandNNlktZEtaazRGd3E1RlExMktabEZMdk95Z214cDVLdHVuMHdWVFVHQkJUZWZsYVpRSw?oc=5",
     "fuente": "El Informador",
@@ -546,6 +546,12 @@
     "fecha": "2026-12-19T04:12:25+00:00"
    },
    {
+    "titulo": "¿Qué son los enterococos y qué le pasa a tu cuerpo si nadas en una de las 14 playas reprobadas por Cofepris?",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbjNaYnRlQkJ4d0ZLTDJ2YlRuMVJ2eER3dFBQM1pYbkd2UUFQNU9DZWtSY1R5MzI0UGtDUGpaQXAyV0laTmloYmpYY0ZrT0M2Y0JtSlFaS1dxYlVfdmc5OHM4V041Tkg0SGFSa1RNaEFXeDRCc1ZvZnpkNUdUR09qV1JXME5fdXJ1QktkWERB?oc=5",
+    "fuente": "Grupo Animal",
+    "fecha": "2026-12-20T01:51:47+00:00"
+   },
+   {
     "titulo": "Playas de México: ¿Cuántas playas de México sí son aptas para nadar en diciembre de 2026? Según Cofepris",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORWhJZlpJNERST3VjQV90c0xyRFhrTFBjNmhQTHJrM0ltdUdEWmJUZUtxWW8yelBfLU9RNXotQ2JWc1Vkd2RoTlRrdG1JQ1ZSejJwaG9GMVctMkVrOHBTM3R1cVdicldEX05hR1BSeV9McFJfTC1YdXJMOEpPUFpfQVZHTTM4TG1ocnE3YWNnTjZpLXd6S0N6eVRSSVlXVGxRTUh4b3VQYkJRaTRIOEQ4SHZQWWFWeC1CUy1kTi1PRTYyZFJRZEhqRnR5RGtqTjRBMHZfV0g5emJIcFBOS2VEUGdtX3F6NWFn0gHuAUFVX3lxTE83cmFOYm1SUG9PaEtRcUp0TnkyNmoxc3czb1hWOUZVOTEydjZTUDRQc1R1V1V1dTZfazkwMVFnNW1YenM1RGF5cTMwM2U4QTlvQkxtRU5vQzJXVml2WDFhcURFdExralF0SnI2am8xZkFmaUZiWjBxWmhqeVZiUU9Ba1g1dDBpNDZwNVZLbHhaUlItalNUekVCSWgxczhRZkRKYzA5RTZrTjdReHRWOVA4NmZtdGhwaWhTakFURzc3S1NTcVBFd2pIVXFfX3puTzNZNUJQMjRPMXVhc3VxLUFqU21xUXVKQzB3SWZYM0E?oc=5",
     "fuente": "El Informador",
@@ -556,12 +562,6 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkY1UG5TX21uRVhNalM1YUpPX25pTTQtTUkwakkxV3JIZXRsYXNtc3VURzZ4azZCRUtSYnpsNVZJTG9WSlNzaFpuOS1Dam1RQVJvOER1ZlRTcmRZZGlmWTBKRWFBOXpaTzJfb09Yak0zOGdGVzB2ZjI1Y3lPU1VHSnZRNVZabjdfWUNUamRDemJNMGw1bkVHTGllY2JBV1hUNlZ0Z09KZ3NpQ2xidnZ4NG9UaFJjZzIyZ3FNQg?oc=5",
     "fuente": "24-horas",
     "fecha": "2026-12-19T04:15:34+00:00"
-   },
-   {
-    "titulo": "¡Aguas con los paquetes vacacionales baratos! Alertan por fraudes en internet",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYm1NX3VHV21xeHZLSHNodW9YeTFPUjl1TS1pX1g3RUlHcDBxS1Y0enhkNll2Q0d2bmh0eUJ0T2VkbEI4aVVNd3h1MUE4X1lMZHlXWTJXc054ZGxrS1VkelRHOVNzbFp2LV9CMFNldkIzU3BTRjRneHBZTDdMaE54T0lsQU8wS2VMWEhCcldfT2JaTTIzWWpUUGFKRTJsZTlubnJFOUhNVU0xT2c?oc=5",
-    "fuente": "24-horas",
-    "fecha": "2026-12-19T20:31:17+00:00"
    }
   ],
   "tequila-vinazas": [
@@ -573,12 +573,6 @@
    }
   ],
   "ayuquila": [
-   {
-    "titulo": "Detectan metales pesados en la cuenca del río Armería",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTndvV0JYUnJQOHp1dC1aVHlQWUVMeXpYckxBQmRzWG9XTHNqTmVTZGd2VnJianlsdUpRNDlmSDFiWm1KOWtmQkRqVUpodmt3bktWejRvUEJuTGtQSU5hSWVtUmZhNnhfdXhEc1RwVTJ0aVdCSmNtUjIxYWtTRngxTndyRjRmMUF1MllPRlNFLTdFbjZZWU9vRm55TmVySXRZNkUtYTVmZGVDUXN4ajM1amlSUQ?oc=5",
-    "fuente": "Meganoticias.mx",
-    "fecha": "2026-11-20T08:00:00+00:00"
-   },
    {
     "titulo": "Municipios integrados en la JIRA plantean proyectos para el 2027",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZtSGxRTlRmeGZDRFI1TVl4bUszY29UUUxKOHJEcjlPVnpZOVpDUlpvcVA3TGlqWG1Bd2lIV2tveE1MczQ2ZUNCQ2ZEZE93Zk9Fb2ZXanA0YnJDUjRaZU9uOHlNc0VId1FuVEV4clpQVFEtdVg0ZE0wVEtCZHZONld6N3hkVVQ0SjIwVzZHVWc?oc=5",
@@ -618,12 +612,6 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON1hCeTFWRF9nTG0wazdmWjIxRl80WnJPUFJyQWwtZVVlLUxJWjk1MXBfdU0wdnh3X005Y2VSOFpwV0xtNFpwZzY1VUxyTG0tbFJlUXREQ0x3T3RiellTekZMRHRaUElILV85bUJKeDByUUd4Vzg3amhwWWdQSkxlQVlNczh6YTZiM0NsdzVTTDVldnM0VzVCeU1pb1BGdmJ4WHVuMld3VVVNS1VM0gGyAUFVX3lxTE8yZG9lSzRKU29TSzBqR1JRTUx6d0tDZEgyQ19tbHZGWXVlbUp5VWxRYUpxQ1Z0SFRQZ1RQX2dKeG5EeGk0eTI5QnktMHFEYWt1SkRQNGlVelJXSVljUllqdEtTeEhmb1R2MWl4OFh1T1h5N2QwR1BGVmpPNU11OHh2eTZEQTNQZklQQU4tOERCbk1vLURYRzg2TnRDbGtLY296SkplYkZibTY1bzFDZkczclE?oc=5",
     "fuente": "El Informador",
     "fecha": "2026-12-01T08:00:00+00:00"
-   },
-   {
-    "titulo": "Restablecen servicio de agua en colonias de Zapopan: SIAPA detalla avances",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMm15bXIyVnJoWXdWY1hkTHNyZ1oxc09pVTVFbXJxOUJaNm8ycDVnc1BNdlJEVXZtY0lSS25oSHR6RURtLTNRV0M4RlRDazlzVmhNNGJ2TE1icUJlZkFaLU5jVWdnSUdBcjRlallqTVNuV0llR3pEYjVsQVgxdi03LU5weFdGMzhWbmh5bW9NdFdCdw?oc=5",
-    "fuente": "Puntual Jalisco",
-    "fecha": "2026-11-20T08:00:00+00:00"
    }
   ],
   "hasars": [],
@@ -669,12 +657,6 @@
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVWxuanFmc3EyWkh6cFZlREhuMFJwc05Ub3ZKb3VLNXpTaTk3STl3MV90eS15VHVlY0hWMXp6emQwQTRKZE1ucFE2bHJoN1RpLXluX3g3a2lZaTN2RGZZNk9xMWdic0ZScUg1YmlyMjhRdzh0S1FNVlllQzlRb0xFYnUwR1lWaXhSc0xhZTRTUWpjaXc5dGNQNGhXOERnX0c5MGxqNHlxem5lQXptaEpSVmhNcW1EVUJnZ3BVR3hYNk55cEJpbTQyTGFTQmo2R2JZelBv?oc=5",
     "fuente": "AFmedios Noticias",
     "fecha": "2026-12-03T08:00:00+00:00"
-   },
-   {
-    "titulo": "Colonias de Guadalajara comienzan a recibir más presión de agua tras limpieza de canal de Las Pintas",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNenliVWNuWklTUWRTVDdKLU1LY2RHZmw3ZU5aX2NNZWNqR2dJQkNVMnlWZUhfZ0RUQ1ZCbWR2Q2JuMDdvcTFpbkptR1dySVZHcnBKLTlJV0xZWk85U1BPVkI1blJOMnNLcnNvUTNVN2hoWFJKRXVTWlZ0SHM0X0x4ZFNDV3ZEV3BBdWoxRUt3dHJfRmpGSDNlanhSQXlCZUdhVG5RWDVXcTZDdmFudUZhb0UtTlhZNFAyMVN1aGl3YTh3aEdvOW0waGFROXpZWGFqaWRaMHlITTd2ZHJfa0N4QV9WMHJhdi1ZcWhvUEhjSE8zU05EcXfSAfsBQVVfeXFMUEFYZFc0dDkyYUh4Uks0QnhXMm9ObTRYVGJkTE85VHIxUndaUkxTOEp3ZzdNNy1HazZzaEJ2QVNuRjc1aC1zbEFyZWVTVEw4bkJTOEY2ZHJycUxWN2RwNFVGeXhtWUZ2N2lOckwtSVdtRFVacEJydXc3bDRLNGpTN3YtT1pnVzZkZ3JqdGhDQUtWdFdzTmpsbEEzVVEzVVJFbXhtWEt3X25oczZxMEp6WVV5aTBEUHE5MUdxR3k2b0psTFRXdndPTjlxUkZFcUlvdHg2cVVScTNyeVVJcHFpN3E3Nk5nOWd1TGlBeUNnU2dRREEtbDNmVU5uSVU?oc=5",
-    "fuente": "Radio Fórmula",
-    "fecha": "2026-11-20T08:00:00+00:00"
    }
   ],
   "sayula": [
