@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-20T12:24:32+00:00",
+ "generado": "2026-12-20T19:22:37+00:00",
  "generales": [
   {
    "titulo": "¿Qué tan llenas están las presas del Cutzamala? Alcanzan más del 90% y registran su mejor nivel en ocho años",
@@ -12,12 +12,6 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmaVBmb2JTcTV6TWsyeUZoemhlLUV0cnJOemRkYUZ3eVYwM01mTkNGVlZPemhLRDJLN1BSR1RRSHVueTJaUE1sZXEzbHlmN3pwV1NtUnB0SXM1NEk0SlQ4U3d4aTNkcWc2cVRPUldMa3FKckdORkQw?oc=5",
    "fuente": "Maya Comunicación",
    "fecha": "2026-12-16T01:45:37+00:00"
-  },
-  {
-   "titulo": "SIAPA reduce tandeos de agua en Guadalajara; actualizan calendario",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVk1V0ZYbHlJME1PRlpQZF95dzZrWkI1dW9mdlcxUndwQWZ4U1kwSF9DLTh6Z2pNbU9iWHl0YmlWdFJYZzU1VkNGVVpJNEdUZE1Yb0VwYmNFOUg2cUtyZzhibk4wN0tlbU9ab1pfeHV3ZkNtcC0wb3l1ZUdXbGstN1U2SWRsLUtzSng5cnE0STdUWmlrMmhrZkVpUmhaeUFTZTktRG91QmRxaDBhOHBkMTJtOFFXNTVDM3NERUpJcw?oc=5",
-   "fuente": "Debate",
-   "fecha": "2026-12-15T17:01:36+00:00"
   },
   {
    "titulo": "Lista de colonias con cortes de agua este sábado 12 y domingo 13 de diciembre en el AMG por los tandeos",
@@ -83,6 +77,12 @@
    "titulo": "¿Vives en estas colonias? Calendario de rotación de agua del 30 de noviembre al 3 de diciembre en Guadalajara",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQakwtT0hCS2dBS194NVZzREZ2SDR2RS0zRjA2eGhscUJqbVlwOUpVXzRaRGstclp1LTJ3VlBvZFBLOHYtTlhaQlNsMFUtSTVmSGctT0RZS0dDaDB1UWhiVjFKX1BwdE9qb29pZHByOVM2ZGpfek1NOTBIdkUtLXhNTFVmWnRuZzhFdHZMUDN3czhlMm04SzZ3UVpRdHowdi12MzktNnI5eFNFMnlIQzJvd0tmT2RGZTBfbVRwLUpOZ0lJVUt1MmNxR3RaQUtKbmpzLUxCc2lUZEdENWViZlBR?oc=5",
    "fuente": "UnoTV",
+   "fecha": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "titulo": "Conoce la lista completa de las 627 colonias de la ZMG con condonación de pago del SIAPA",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmJKN1dyZFNrbFkzQ2FMMHo5WURCVnNUT2prMEVrdGVDaV80anJjbmE3ei1DNnR3TndFQkFyc2daQklKcG5adnBKQlNsczFtSjBfandKdTgtMi1aaGtmMW1FSmpqdkJTaURHcElweU1rWHZGcTV1czlVdGJnYWgzRTRMNml0TkVoUHkzSTBsbVdOdzV4ZGQ2eFVCNUtGZzNaZnZCbFVhekdGOHhiME93ZXU3d0l3RHdTOFRYS2lnVnlLOXdpRUHSAcsBQVVfeXFMTzBJQnJGSEVmU0dZbkJlQmtPOHB6cHdWang5M3RKZks4WWxWZWlmaURWcG5aUEFBRjBYclNoNXJkYlk2RWk5cmVnMFNIa0k5bnFKekxBd3dvWVcxcXFIWVhlNnRYSUt3YkpfMWpVMjlVZnZJY1ZYVVRwZ2xYMURWYXl1M2wzelg3VW5lbFRGWUxSU0lDd2RJRVFrLU9oUXZMQlhQYkZ1UVR2VDhraW1FQzVjT2NWN1g2OUF2RUExUGRPeVVET01XVTRITjA?oc=5",
+   "fuente": "El Informador",
    "fecha": "2026-11-30T08:00:00+00:00"
   },
   {
@@ -167,22 +167,28 @@
     "fecha": "2026-12-11T08:00:00+00:00"
    },
    {
+    "titulo": "Clausura Profepa dos establecimientos, presumiblemente relacionados con vertimiento de vinazas en río Santiago",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORld3R3NHbnhVQlpPQkZoYkZzOVBtT2h1LTVTVnc2Mk9MRHpoT1NBNm9UV19RYjFRZm5iVmM4WU4wczljeEluOXloTHZFdlRfdDh6YTZ4WVhyV2ZDeVYtZ0NFODAzMVp3N29iNHQwMUFlM1ZMMTFNSGw0ZVEtOXdWTWk1eWdrczFCYUNDX2lyTzBKRXhNcFZaTFJQNnVydjV4WXlVX2pha0dSSWdUZnZjTGhQcFBGd2IxZkRrZFFYcDFvWXcyLXBsY3NUbGE4MGVCb2FsY0R5a0I5Q0NaTmJGUFNFQWpRWDg?oc=5",
+    "fuente": "Gob MX",
+    "fecha": "2026-11-26T08:00:00+00:00"
+   },
+   {
     "titulo": "Analizan alternativas para el saneamiento del Río Santiago",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUVldkRFdjdhVGptdEVaeEpmRmdwLU5mOWRFbVY4QXdKZ2lBZUpwZmZabzZuaW5pY2RueTluTXEyMkgzUE1CekFxOXNqbDNfc3NOSVU4T1VtTTM2eVNMUUUwTnU1YllYMTBqM25iOHdLWlVGY2ZrRlhWNVotVk5vMXhzeWJIRko1dUxYWW5kbjVkdm5zZTRR0gGXAUFVX3lxTE5MTWk4Z0REX2lRMmE0ZE04b210dy1vd0ExTnpaYk9fT0QtZkxKNjRvWGhkcjdDaFU5Ym84LTFBTDBiWTZqd0pVMWxhbVFkRTUwVkFjaVFQNUQ1dVZSTFNYRTJFRVBmZTlXUW00V3ZWenRleFNPZTBHQlpvZzNCV3lETW5La1o3eEJWaGNzamZkcUxJSTREQXc?oc=5",
     "fuente": "MILENIO",
     "fecha": "2026-12-15T21:24:59+00:00"
    },
    {
-    "titulo": "Adrián Vengas: Propone un nuevo sistema municipal de agua para El Salto",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2RIRFdYLS1ST3RmSk9ZcW8wam40SzNRTzl6eWlaclNyRks2ZzZPNFZObXVXdGtXcEFMRERScXBrMXhfZDMzOUhwQnhWRkx0S2ZOSkEyVnhlNVp2Uk9tckgyNFJZeDgyQy1lUDZEUG4yQWN1NVFMeWktMjdJT1ZMOTRKT0NsZEJMNE4yaHJXTF9jZlRlcmVoN2lxMHdCMW1EVjAwcFIzckk1S05FUE1zLXNKMXNadw?oc=5",
-    "fuente": "Semanario Conciencia Pública",
-    "fecha": "2026-11-29T08:00:00+00:00"
+    "titulo": "Instalan mesa de trabajo para sanear el río Blanco en Zapopan",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbHFKdmpvd0h1aXhGQ29WWWk1dDROT1p0QjItUmRHVlBoZE1HaVFHb0wxaGh3QmxpVkFPWWRBLV9QTEZsMDAwZGgzb3hzbE43VU1Ecl96Zmx2R3lsY0FZQ2IzTENrb3pEeU1ReGcxdlFJS3p0Q2FfWnNjXzQ3NHRMTU5Ocm5WS1hSeFRfQQ?oc=5",
+    "fuente": "UDG TV",
+    "fecha": "2026-11-24T08:00:00+00:00"
    },
    {
-    "titulo": "“¿Quién dio la orden?”: cuarta marcha por el agua en Guadalajara exige justicia y agua limpia",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaUhzWjlUajBFMEJHT3ZfVURUdlhMcGpmcHo5Z29vZ2dBWUFReGREamVuY0p6d3dOSjR6UEl4eW5LaUNJLUdGbVZKNmJ4LWlZald5Qy14NlphNHFPUEQ2T1hsZmFxTXZwZzRmTllURENzekU4WGJKSWhpYmFGOHBBS0FwbHhqajZNeHYwSXN4eWhmQnMzeUptRGFZSjBqdGM2NFdTeXhFWHF5aERFRHo1SjRyWQ?oc=5",
-    "fuente": "Zona Docs",
-    "fecha": "2026-11-22T08:00:00+00:00"
+    "titulo": "Tras muerte masiva de peces en el río Santiago, clausuran 2 instalaciones en Tequila, Jalisco, por descargas ilegales",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTGl3TXU1dEpZTHBfeElXa2ZhSl9uSUlrX1RydHdOazZqdUZtQm15cjIwMVlhNEJwUVRLLXcwNzJHSmNwMmJ0bUNUNHBwZnFZNTZsMzByNHBzMVB5TjU0NjBmejdjUURnNEVOVGpXQXBILUtYb1hETlZDbk13b3hmSkk2ZHJSODJYdFFvN21RMU40VmJmSVQ1aURUUFFNZVgtTVJMX9IBpAFBVV95cUxOczV0OHRMUUIwdUFpWkdVVHgtVVQ0MTNUV1lmQ3pUY0xKQVBoNUpPUmVCMC0tbG15SVMxNncwbFlHVk1RbE11aTZva21kMDA1ZlhYNzhFUGNJSEdtM3NYZHpVandiZ3FhS01NZDhMYjVsZ01JX3F5Zi1ielBvQW9ZWlZYVE92cnFRbFdhVHpZR0VhOGpZQ1FFcGh0am1KTXVBSlEyLQ?oc=5",
+    "fuente": "Telediario",
+    "fecha": "2026-11-27T08:00:00+00:00"
    }
   ],
   "salto-juanacatlan": [
@@ -245,6 +251,18 @@
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONE9pWmNiUHJyTXFtelNMSXJkYlRfTG5Jc1l2TzFyZ1R0MGZQSW50YzBUa3BvcFhxWFJQZUZwZ3NlaUw1dXZhUFpFd21nOFpOZzVOTTVSMmZ6LWp3ZkV3YWJmNWhHMUhLSkZQbnhDN3RoUFFCVkRyMk1NMVpQbDk2MTE3TW1PN2FfczhndVotT1ZSSmhRcGVnTmx6QXRiVW41NFBad0l0TGlaZFFwRGdlLUkwNVMyU0VqMnJGVzRGVU1LTnphM0N1bnNZRnpUdw?oc=5",
     "fuente": "N+",
     "fecha": "2026-12-18T15:53:29+00:00"
+   },
+   {
+    "titulo": "¿Hay contingencia hoy? Esta es la calidad del aire en el AMG este 20 de diciembre",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONHJmcTYzcndGR3BEakNvLWxET0diT05laDduRHhtMWRBUmpXUVpoenZVVHhCWDZHTFZlVUFxbGZycjl0Mm1UUlFyZEItdk5sd0RUalhzNENZd1FKYUw0dEdsTlNrblRGMndRZEtzanZXcE9yRjhjSzFnT1hybEoyOXNWdFA3dVdjUHNFM2Z1SHd3d2JTUUpMNHJlQzd3eDdIbnJ1Y01wQnRvQnNv0gGyAUFVX3lxTE1nRGJoMzB3UVE2dnhmNUpBa3NpRkpLcUV1OVRCVDg0dTQ1RHFTRmhSejNxa2d1Y2xPMjJXUDdacWU4MmxULWh6QktmZkRYMnR4WGd0VEFzWEVyOC1LdUl0QnNpajM4c0dYODF1SXVjVVEzYjFnZXNUclpjcUZCMlNNVnhhTHBjQlVSejlNamtpWElqamFsYTZudnJzODZTanlRTlVQeVViWi1DeEFKZDVzd2c?oc=5",
+    "fuente": "El Informador",
+    "fecha": "2026-12-20T14:13:37+00:00"
+   },
+   {
+    "titulo": "Afecta Crisis de Agua Sucia a los Habitantes de la Zona Metropolitana de Guadalajara, Jalisco",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTjJJSy0xTjZjZFJtUl9tY2ctRnJkZjExRG9DYnRhQWpIWmdQeEtIVzBMU2tyT0s1ZTBkQm9id3hhekwzc1dGZ2YzaEpseTJPR0pCLU1JdWhiamNBQlBlZ2JkR1dQX0FpWk9wdnRJUVR0QnVtVnFwRHBEaUVGc2tWang5VHZfZjRYN0tMVHhqSW94aDlfVkY2SFRueTB6WXVISWtNTmVCcjZ2Z19ic0xtYnRFY2ZvMXp6c2o0WVFQcVdPeTdaTzlaS19YZkc?oc=5",
+    "fuente": "N+",
+    "fecha": "2026-12-18T15:54:48+00:00"
    }
   ],
   "tandeos-zmg": [
@@ -281,10 +299,10 @@
   ],
   "el-salto-industrial": [
    {
-    "titulo": "Honda acelera su producción en Jalisco",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZkg3bHBJNmFzamFkaUhLcGVlWVFpenZBeE9BdzZRbHFIaU1oa0NaR3BJUlY0SHBOa2dQRlF4NFg2NGpMek5SQXA0YlhJZV9KZGlPVWNHbS1qNGpFMHFMWlJDRTlDSmU1QWJKckJBTk1kUEFNbG43c1RNSGdETWJoYTZUNmRMdw?oc=5",
+    "titulo": "Jalisco acelera su expansión industrial",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOXJJS1pTUlVkSzVYbUxIZ05UQkdWamk2ZmpMdlg4SG5qNncwTEF2U1FrOWp6ZkxnRkJpSUtRUjFxN1pLeFBzYUF0VGp1dlFFWnpWZlRYYXBRbWx5RjI3dkpmUGV0U0VZMFhodEFpSnpUVzdIRjYzMzRKVDdUSFhGVnlKczVCY1E?oc=5",
     "fuente": "Somos Industria",
-    "fecha": "2026-11-30T21:52:02+00:00"
+    "fecha": "2026-11-30T21:46:46+00:00"
    },
    {
     "titulo": "Barreras no arancelarias de EU afectan a industria de autopartes en Jalisco: Rubén Reséndiz",
@@ -305,10 +323,10 @@
     "fecha": "2026-12-15T02:00:00+00:00"
    },
    {
-    "titulo": "La estela tóxica del Río Santiago",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iSVlHVmJDSHl3ZnBNTm12SzRVWGdxYjhvOFVXOC1hRXMwNno1YjZjTUlXZ3Azbk05aEFjSTlsYzVWY2JVbFFQQzdTNjROVGlQVUplaDdsdW1nNmJ0Y3J0OUFSRFFLRHJBOFVEeTRpLWd6SnFrT2VHdQ?oc=5",
-    "fuente": "Gaceta UDG",
-    "fecha": "2026-12-11T08:00:00+00:00"
+    "titulo": "Gonzalo Álvarez arranca precampaña en El Salto con respaldo de su familia y militantes",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPS1MyZkl5QlJDemc3Q3Ayc0gyN25TVlF5dWhqSGk4Y3U4cmdCREhaRTNsekRheWwzUDU5aUR2cl9wTzh3TnJPeldLOGpEMEJvcWNlM2pXVWhWVkFNcDJiVDk3cnVfc0h2MkR0ZUZPTVBPRFdvclRoc19xcDh0Wk9vNlkzQWk2QnhxcEJMWUJRWUxNd2tuaFR5MUxLdjFURHhIeXU4N3lpdjYwZzh2Nk96eFk3cy1jM2NNbF82UUR6T1p2OGdBWTN4U0xLbENpdXhCRFlvZEdwcktYOV9fTU9MZWNDVlJ6RTRENGFR0gHwAUFVX3lxTE4xd3p5UTNPbVo2WUVFZG1hRUxRcG9Fd3Q4bGJSY1VXZUZJc1Z1ZjdOaGlFSTZIYk5QclRHOFVxbEtyWjdsdThMWnZGUjZHV0NiSUx4cTVEUHFQV25WMkpsMEFyZTNRYkhEcUxaTS13QWhIWkdCMU9qNWdEMGNOQS11YmFQc293ejRGcV82c1hrWVZjaDZDX0hqeGF0aXBZZ3lNU2Q2OGt0eHVzaFUxMFdELTdlVEZxOWpkSEREWnF2U3ppSTVKdWlOd254QkRXeWMtdHVUUG1kQWVRaWl0VXdCNWNTWjlnQWlxSk5iWDVYZg?oc=5",
+    "fuente": "El Informador",
+    "fecha": "2026-12-14T01:59:09+00:00"
    }
   ],
   "picachos": [],
@@ -446,7 +464,7 @@
    {
     "titulo": "Anuncian inversión millonaria para la Barranca de Huentitán; mejorarán accesos",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkVlLXBySG5yRFVwUjBuTnh1SGE3N3V5OHQwVEdlTUhVa1ZWZXVXdFp1blE5blZyOFp4T3VGcW5XY2lSbndIMnpaVjV4a1h5eVdENEtKUDE4MTVRMlFnTW4zeWpuQTJPUHFnazFKaXNmZVVHdmUtWmpxY0NkLURBQ2NiQnoxRFR2OEZyWtIBjAFBVV95cUxPeWJRdHJpalZZd1cxdVpaQXRlTUhXa2REbXR2WWtSY25FLUJKR0Y5d2wwUTU1bmZmR3J0d3ZQWnVMa0xiS2tIdkFvVFdqS0RzRXBQWG1CTkNocXlnbFNvbE9sNHhGUnMwaHh0cHFYaXdrMFVlOWlnZzlzQVkzSWtjS0U2eGNMSHZ1OVBJcg?oc=5",
-    "fuente": "Milenio",
+    "fuente": "MILENIO",
     "fecha": "2026-11-24T08:00:00+00:00"
    },
    {
@@ -457,7 +475,20 @@
    }
   ],
   "arandas-fluor": [],
-  "vinazas-ayotlan": [],
+  "vinazas-ayotlan": [
+   {
+    "titulo": "Derrame de 20 millones de litros de residuos de tequila contamina arroyo en Jalisco y genera alarma ambiental",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUzd3UzFtWURhMjNRb0xGVUhMUDl5aDJpeG9UM1lwVURIc2podHdjT2Yya0o3bFozRWdCMk5MaUUwWE40YlhtUTUxdmVmVWJBMHlCYUVyeXM2dHJMR0UwekdqNU1CSEN4RWlSX1R1OFZ0bUVNeER3YmJmZ1FCRmhRNUcyb2NPS0VaNkF3QWVBNC1taFM3YThBenB0NW41QlhDOHg3eEc5THlMTlRRU2gzMnlkOUdteXJTYWZEck9VYnlFZUV3aUx1a3puOEFiN0U4bmVyNVZuVXhBY2RGNEd2VGJIX2h4a0gzUXJNVkFZSWRwanBZQy1ZeVVB?oc=5",
+    "fuente": "Debate",
+    "fecha": "2026-12-20T16:28:54+00:00"
+   },
+   {
+    "titulo": "México: un derrame de residuos del tequila expone la disputa por el agua y la limpieza en Jalisco",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDI0VjFINW5kNG5qLWtPdjBvaC16anN2RzhQakJYNzBWTHNHREtBclNKblV5NlBabnVTVUlna21kQWNBeF9QYjBkb0V3REp1d3FyTXhKczVlNkJocXJwODVETmVKVHZLNzV3NmJ4R3BBWGJBVjhoRE0xdUpuYlMyOVNCSksyVEhsNWF0ZkVVaHRSQmw3TDBB?oc=5",
+    "fuente": "www.razonysaber.com",
+    "fecha": "2026-12-20T13:27:49+00:00"
+   }
+  ],
   "lagos-moreno": [
    {
     "titulo": "Padre buscador abandona búsqueda de su hijo desaparecido en Lagos de Moreno, Jalisco",
@@ -566,6 +597,12 @@
   ],
   "tequila-vinazas": [
    {
+    "titulo": "Derrame de 20 millones de litros de residuos de tequila contamina arroyo en Jalisco",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTHIyaThLZjFCVS1wZWtEZ2ZOVFVMY09NWnY3UUlFQzVhLWZ2RnUyT1RWVzNmRjAtdzlwZE1ic2VLajMxSlZoNDVvZGdQak9FZDZ4Q1NpM0x2SnM0N3VTNWdEOUhjbS1mc1hCX3NkRlhXMGVsMkZqemhvZzhHeVQ3b25SOHNVeVFqeVFBV25ldFJNZW1wSEZvYXl3cFRINkZtd2hBanVQenlKRlVzZlZJVFVoWWJLRGR3d0dxSmY3NVliRVdo0gHfAUFVX3lxTE5jejdDdzBTUlg0SWRvSVMxVzM2U3RKR2ctQ05TQklmSXFoM241YzQzc044cldZMXF3R2pwV3k1cVk4ZUtxMVYzWGRJRDBfT0NvNWNnVlp5UHhaM3RfdlFlaU5tUnYwdEVSQjB0ZlZwcmY4WWxtLVJvdEwxcEszV3RmYlA2bFZ4Z3AzeUFlVUhaRjJpYVBIVWIzVi1IQnRybTEyNmtvbWgtdUk3dGo5NTJIcnRtSFpweUczdkd4V18taDVIOHhyN0Q3VWFieTVCcVk2TzZ0TlctVWJxUUlyaVk?oc=5",
+    "fuente": "Infobae",
+    "fecha": "2026-12-20T15:05:00+00:00"
+   },
+   {
     "titulo": "El costo ambiental del auge del tequila en México se refleja en los ríos de Jalisco",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaF9MbHh6OGhzZ2p3ZlR6VFE5VXFvWlhqQ0JtblZzaTNZb3FabVVyejBoaG42UXF1VmN5ajlucjdieDhxQmZ0aVZxOWJWbmlWa1ROTEsyUXdfWEo5Ukw5THhTUVBDTEN3djJyOXpEaXJobTVRcGpGY2x1SXVNRzdybnMtRFY1a2VGMEQzSkxGSjFqQWNmaHcwbnVaMndXRzMzQjY2NE4tdUtDYmlXZzdrdFlGd0pYajZB0gG-AUFVX3lxTE03U1Z0b193S0pHQ3V2QjVHSFZSc19wUHhISkliUUU0UW9SbkpFZFRBWjBEOE9heGtMa1FDdVZkN1JQRWhuM1p1WnFuVFpCbktyNjZVWUZfRDZYXzAwSmxUMEp3d29td2JvZV9Vcng0ZnI0M2syUmxxWW1KZ1pZY1lxNXpLbXNnbVBwMFdXZ2ZQS1VhbzZIVUJjWWg3amxIQkV6YXVfM0NULWpqZmRWZnl0ZHpqb2hKVnBzZTJkbmc?oc=5",
     "fuente": "El Economista",
@@ -615,7 +652,14 @@
    }
   ],
   "hasars": [],
-  "tlajomulco-fracc": [],
+  "tlajomulco-fracc": [
+   {
+    "titulo": "Vecinos de Geovillas La Arbolada alertan por construcción de nuevos edificios en Tlajomulco",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb2pLZEpvYkJMTnpxajNHU3BIc1VycGVhYktRaU9IZEZaZ3dYZTluX0ZvVWJtcTZJZWQwOXV2ejdxeVJIakR0eWZPalJVbWJVOFIxQUhzZ0dOY0hBRU4tYkl4QnlwdHZkdnZlOWIwUkdpYzhqSkZLaWtDQzRLZTdIM3V2cDdfNkx2OXZaSldTLVNkeDZNZTBFWklYVGFXNmpsUnhjdXhpRzJvMDNzSFRibVJ3ZU1hdWxfSVlnVmU0RUZUWUJkZlNpV0F0MHM1TWladDFHbg?oc=5",
+    "fuente": "El Sol de México",
+    "fecha": "2026-12-04T08:00:00+00:00"
+   }
+  ],
   "acuiferos-zmg": [
    {
     "titulo": "La UdeG en las calles, fatal para el gobierno de Lemus",
